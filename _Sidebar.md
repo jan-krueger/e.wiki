@@ -4,7 +4,10 @@
 * Spritehseet
 * Sound (WIP)
 * Dialogues
+
 #### Input
+* Input
+* InputEntry
 
 #### Log
 * Log
