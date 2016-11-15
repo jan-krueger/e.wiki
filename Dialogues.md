@@ -67,3 +67,13 @@ To connect the conditions with your dialogue, you just have to pass an instance 
 ```java
 Dialogue<String> dialogue = parser.parse(startNode, input, new TestConditions());
 ```
+
+#### Dialogue Condition Option
+
+Dialogue Condition Options allow you to pass if necessary additional information to your condition method. The API currently supports the following options:
+
+| fieldName | Description |
+|-----------|:-----------:|
+| from      | The `DialogueNode` the `OptionPointer` belongs to and is currently calling it. |
+| to        | The `DialogueNode` the `OptionPointer` is pointing at. The next node if this option is selected. |
+| option    | The `DialogueOptionPointer` is the option. |  
