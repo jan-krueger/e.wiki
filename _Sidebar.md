@@ -1,7 +1,7 @@
 #### e - Overview
 
 #### Resources
-* Spritehseet
+* [Spritesheet](https://github.com/sweetcode/e/wiki/Spritesheet)
 * Sound (WIP)
 * Dialogues
 
