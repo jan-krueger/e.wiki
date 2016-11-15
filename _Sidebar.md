@@ -2,8 +2,8 @@
 
 #### Resources
 * [Spritesheet](https://github.com/sweetcode/e/wiki/Spritesheet)
-* Sound (WIP)
-* Dialogues
+* Sound 
+* [Dialogues](https://github.com/sweetcode/e/wiki/Dialogues)
 
 #### Input
 * Input
