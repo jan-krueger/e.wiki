@@ -61,3 +61,9 @@ public class TestConditions implements DialogueConditions {
 }
 ```    
 In this example we tell the API to pass the condition option with the name "from" to the method when calling it. The `from` condition option gives you the node the option currently checked is part of. - You can request multiple options at the same time in the same method. 
+
+To connect the conditions with your dialogue, you just have to pass an instance of `DialogueConditions` as third argument of the parse method.
+
+```java
+Dialogue<String> dialogue = parser.parse(startNode, input, new TestConditions());
+```
