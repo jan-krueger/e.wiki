@@ -1,0 +1,2 @@
+### e - Overview
+e is a simple 2D game engine. It is a project to learn. **It is not supposed to run in any kind of serious environment**, even though I have implemented some interesting features, you might be interested in. Feel free to take a look at the source-code and maybe to contribute or make some suggestions.  
