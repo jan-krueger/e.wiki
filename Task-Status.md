@@ -4,7 +4,7 @@ A tasks gives feedback to its parent so that it can determine if it should keep 
 
 | Status | Description | Method |
 |:------:|-------------| :----- |
-| FRESH  | This is base status of a task. It means that the task never run or it has been reset to be now back in its base status. | Not callable. |
+| FRESH  | This is base status of a task. It means that the task never run or it has been reset to be now back in its base status. | Task#reset() |
 | RUNNING | This is the status if the task is currently running or needs to be run again by its parent. | Task#running() | 
 | FAILED | This is the status if the task failed and returned so to its parent. | Task#fail() |
 | SUCCEEDED | This is the status if the task succeeded and returned so to its parent. | Task#success() |
