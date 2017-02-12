@@ -48,7 +48,7 @@ Task tree = TaskTreeBuilder.create(new TaskRandomSelector<>("start"))
 2. Then we add a filter which says that we only wanna run `start` if `5 > 3`; since this is always true, we always run this task.
 3. Then we add our first child, which is again a `TaskRandomSelector` wrapped in the `randomSelector(String)` method.
 4. We add a `TaskSequence` called `DoHomeworkSequjence`, a `EchoTask` with the parameter `Take a shower` and a `TaskRandomSelector` called `WatchTVSelector` as childs of `GoHomeSelector`.
-5. Then we add various `EchoTasks` to `DoHomeworkSequence` and `WatchTVSelector`. - The ``DoHomeworkSequence` has also a filter using a random boolean to determine if we wanna do our homeworks or not.
+5. Then we add various `EchoTasks` to `DoHomeworkSequence` and `WatchTVSelector`. - The `DoHomeworkSequence` has also a filter using a random boolean to determine if we wanna do our homeworks or not.
 6. Then we use the `end()` method to say that we stop adding childs to the current task and we wanna go back to its parent. 
 7. We call `build()` to give us the ready to use tree.
 
