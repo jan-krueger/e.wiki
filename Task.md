@@ -27,4 +27,4 @@ public class EchoTask extends Task {
 }
 ```
 
-We created a new task called `EchoTask` internally and it expects a message in the constructor which we print out if the task gets called.
+We created a new task called `EchoTask` internally and it expects a message in the constructor which we print out if the task gets called. - This basically works, but is not completed yet and if it is supposed to work properly, you should follow the next chapter.
