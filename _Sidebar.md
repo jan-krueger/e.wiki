@@ -22,8 +22,8 @@
 #### Behaviour Tree
 * [Task](https://github.com/sweetcode/e/wiki/Task)
 * [Task Status](https://github.com/sweetcode/e/wiki/Task-Status)
-* [Task Tree Builder] https://github.com/sweetcode/e/wiki/Task-Tree-Builder
-* Composites
+* [Task Tree Builder](https://github.com/sweetcode/e/wiki/Task-Tree-Builder)
+* [Composites](https://github.com/sweetcode/e/wiki/Composites)
 
 #### Utils
 * ToStringBuilder
