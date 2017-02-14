@@ -4,7 +4,7 @@ You can tweak several settings to let the engine act the way you want it to.
 
 ---------
 | Name | Description | Method | Default |
-| :--: | :---------- | :----: | :-----: |
+| :--: | :---------- | :----- | :-----: |
 | Name | Defines the name of the application. | `Settings#getName()` | `e - 1.6021` | 
 | Version | Defines the version of the application. | `Settings#getVersion` | `1.0.0-1n` |
 | Delta Unit | Defines the time-unite that is used to provide the delta time to various method | `Settings#getDeltaUnit()` | `TimeUnit.MILLISECONDS` |
