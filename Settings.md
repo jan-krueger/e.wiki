@@ -21,4 +21,4 @@ You can tweak several settings to let the engine act the way you want it to.
 | OpenGL | Defines if the engine should use OpenGL to render the scene. | `Settings#useOpenGL()` | `false` |
 | Rendering Hints | Defines RenderingHints used by the renderer to draw the frames. | `Settings#getRenderingHints()` | `empty HashMap` |
 | Debugging | Defines if the engine is in debug mode or not. | `Settings#isDebugging()` | `true` |
-| Debug Information | Defines what information the engine should collect and show in debug mode. | `All DebugDisplay values` |
+| Debug Information | Defines what information the engine should collect and show in debug mode. | `Settings#getDebugInformation()` | `All DebugDisplay values` |
