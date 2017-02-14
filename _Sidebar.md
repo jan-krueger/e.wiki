@@ -1,5 +1,5 @@
 #### e - Overview
-* [Settings](#)
+* [Settings](https://github.com/sweetcode/e/wiki/Settings)
 
 #### Resources
 * [Spritesheet](https://github.com/sweetcode/e/wiki/Spritesheet)
