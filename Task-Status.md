@@ -15,7 +15,7 @@ A tasks gives feedback to its parent so that it can determine if it should keep 
 What is currently missing is the return of our task status. This is easily achiveable by adding just one line of code to our example.
 
 ```java
-import de.SweetCode.e.routines.Task;
+import de.SweetCode.e.resources.routines.Task;
 
 public class EchoTask extends Task {
 
