@@ -8,7 +8,7 @@ The idea is that you are running through the nodes by giving its parent feedback
 We are using the following example task to explain the concept of an Behaviour Tree to you.
 
 ```java
-import de.SweetCode.e.routines.Task;
+import de.SweetCode.e.resources.routines.Task;
 
 public class EchoTask extends Task {
 
